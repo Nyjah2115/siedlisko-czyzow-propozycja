@@ -11,15 +11,10 @@ if (podglad) {
   podglad.onclick = () => podglad.close();
 }
 
-// filmy grają tylko wtedy, gdy są na ekranie; przycisk zatrzymuje je na stałe
-const spokojnie = matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll('.film').forEach(f => {
-  const v = f.querySelector('video'), p = f.querySelector('.pauza');
-  let stop = spokojnie;
-  const opis = () => p.textContent = stop ? 'Odtwórz' : 'Zatrzymaj';
-  const graj = () => v.play().catch(() => {});
-  let widac = false;
-  new IntersectionObserver(([e]) => { widac = e.isIntersecting; widac && !stop ? graj() : v.pause(); }, { threshold: .15 }).observe(f);
-  p.onclick = () => { stop = !stop; opis(); stop ? v.pause() : graj(); };
-  opis();
-});
+// filmy grają tylko wtedy, gdy są na ekranie
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const oko = new IntersectionObserver(w => w.forEach(e => {
+    e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
+  }), { threshold: .15 });
+  document.querySelectorAll('.film video').forEach(v => oko.observe(v));
+}
