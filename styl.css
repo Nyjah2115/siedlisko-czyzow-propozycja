@@ -1,0 +1,92 @@
+:root{--tusz:#26231d;--oliwka:#6f7130;--papier:#fff;--szary:#f1f0ec;--bok:clamp(20px,4vw,64px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 Jost,"Century Gothic",sans-serif;color:var(--tusz);background:var(--papier)}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+section[id]{scroll-margin-top:24px}
+
+.propozycja{height:36px;display:flex;align-items:center;justify-content:center;padding:0 12px;background:var(--tusz);color:#fff;font-size:15px;line-height:1.2;text-align:center}
+.gora{position:absolute;z-index:2;inset:36px 0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:26px var(--bok);color:#fff}
+.gora nav{grid-column:1;grid-row:1;display:flex;gap:32px}
+.gora nav a,.gora .tel{text-decoration:none;font-size:17px;padding:8px 0;border-bottom:1px solid transparent}
+.gora nav a:hover,.gora .tel:hover{border-color:currentColor}
+.gora .tel{justify-self:end}
+.logo{grid-column:2;display:flex;align-items:center;gap:10px;text-decoration:none;text-transform:uppercase;font-weight:600;font-size:27px;line-height:.95;letter-spacing:.05em}
+.logo small{display:block;font-weight:400;font-size:16.5px;letter-spacing:.1em;margin-bottom:3px}
+.logo svg{width:38px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+
+.hero{position:relative;height:calc(100vh - 36px);height:calc(100svh - 36px);min-height:560px;overflow:hidden;background:#3a1f14}
+.hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:52% 78%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1a0c06b8,#1a0c0600 24%),linear-gradient(#1a0c0600 72%,#1a0c06a6)}
+.podpis{position:absolute;z-index:1;inset:auto var(--bok) 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;color:#fff}
+h1{font-size:clamp(20px,1.8vw,26px);font-weight:400;line-height:1.35}
+.guzik{flex:none;background:#fff;color:var(--tusz);text-decoration:none;font-weight:500;padding:15px 30px}
+.guzik:hover{background:var(--szary)}
+
+.wstep{padding:clamp(72px,10vw,150px) var(--bok);max-width:1180px}
+.wstep p{font-size:clamp(25px,3vw,43px);font-weight:300;line-height:1.35;text-wrap:pretty}
+.szerokie{height:min(92vh,62vw);object-fit:cover}
+
+h2{font-size:clamp(29px,3.2vw,46px);font-weight:300;line-height:1.2;text-wrap:balance}
+.ogrod{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,100px);align-items:end;padding:clamp(72px,10vw,150px) var(--bok) clamp(72px,10vw,150px) 0}
+.ogrod p{max-width:30em;margin:18px 0 clamp(36px,5vw,72px)}
+
+.opinia{background:var(--szary);padding:clamp(64px,8vw,120px) var(--bok);text-align:center}
+.opinia blockquote{font-size:clamp(25px,2.9vw,41px);font-weight:300;line-height:1.35;max-width:22em;margin:0 auto 22px;text-wrap:balance}
+.opinia p{text-wrap:balance}
+
+.menu,.zamknij{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:10px 0}
+.menu{display:none}
+.jedzenie{padding:0 0 clamp(72px,10vw,150px)}
+.jedzenie .tekst{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,6vw,100px);align-items:end;padding:0 var(--bok) clamp(32px,4vw,60px)}
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.trzy img{height:100%;aspect-ratio:4/5;object-fit:cover}
+.galeria{padding:0 var(--bok) clamp(72px,10vw,150px)}
+.galeria h2{margin-bottom:clamp(28px,3vw,48px)}
+.kafle{columns:3;column-gap:14px}
+.kafle button{display:block;width:100%;padding:0;border:0;background:none;margin-bottom:14px;cursor:zoom-in;break-inside:avoid}
+.kafle img[src*=laka],.kafle img[src*=neon]{aspect-ratio:3/4;object-fit:cover}
+.dwie{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);max-width:980px;margin:clamp(44px,5vw,76px) auto 0}
+.opinia .dwie blockquote{font-size:20px;font-weight:400;line-height:1.5;margin-bottom:10px}
+.zrodlo{margin-top:clamp(36px,4vw,60px);color:#5d594f}
+.kontakt{display:grid;grid-template-columns:1fr 1fr}
+.kontakt>div{padding:clamp(64px,8vw,130px) var(--bok)}
+.kontakt .numer{font-size:clamp(38px,4.4vw,64px);font-weight:300;line-height:1.2;margin:22px 0 10px}
+.kontakt .numer a{color:var(--oliwka);text-decoration:none}
+.adres{margin:22px 0 30px}
+.kontakt .guzik{display:inline-block;background:var(--oliwka);color:#fff}
+.kontakt .guzik:hover{background:#585a24}
+iframe{border:0;width:100%;height:100%;min-height:420px;display:block;background:var(--szary)}
+footer{display:flex;justify-content:space-between;padding:26px var(--bok);background:var(--tusz);color:#fff}
+dialog{border:0;max-width:none;max-height:none}
+.szuflada{width:100%;height:100%;padding:12px var(--bok);background:var(--tusz);color:#fff}
+.szuflada a{display:block;font-size:31px;font-weight:300;text-decoration:none;padding:11px 0}
+.szuflada .zamknij{display:block;margin:0 0 30px auto}
+.szuflada .nr{margin-top:28px}
+.podglad{inset:0;margin:0;width:100%;height:100%;background:#14110df2;color:#fff;padding:64px 20px 20px;cursor:zoom-out}
+.podglad img{width:100%;height:100%;object-fit:contain}
+.podglad .zamknij{position:absolute;top:12px;right:24px}
+
+@media(max-width:1100px){.gora nav{gap:20px}}
+@media(max-width:820px){
+ body{font-size:17px}
+ .propozycja{font-size:12.5px}
+ .gora{grid-template-columns:auto 1fr;padding:18px var(--bok)}
+ .gora nav,.gora .tel{display:none}
+ .menu{display:block;justify-self:end;font-size:19px}
+ .jedzenie .tekst,.dwie,.kontakt{grid-template-columns:1fr}
+ .trzy{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--bok);scroll-padding:0 var(--bok)}
+ .trzy img{flex:0 0 74%;width:74%;height:auto;scroll-snap-align:start}
+ .kafle{columns:2;column-gap:8px}.kafle button{margin-bottom:8px}
+ .logo{grid-column:1;font-size:22px}.logo small{font-size:13.5px}.logo svg{width:31px}
+ .hero img{object-position:55% 50%}
+ .hero::after{background:linear-gradient(#1a0c06b8,#1a0c0600 20%),linear-gradient(#1a0c0600 62%,#1a0c06d9 84%)}
+ .podpis{flex-direction:column;align-items:stretch;gap:18px;bottom:24px}
+ .guzik{text-align:center}
+ .szerokie{height:auto;aspect-ratio:4/5;object-position:30% 50%}
+ .ogrod{grid-template-columns:1fr;padding-right:0}
+ .ogrod h2,.ogrod p{padding:0 var(--bok)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
